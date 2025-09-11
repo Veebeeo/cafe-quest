@@ -13,15 +13,32 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.visesh.cafequest" 
     },
-    "android": {
+    "plugins": [ 
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow $(PRODUCT_NAME) to use your location to find nearby cafes."
+        }
+      ]
+    ],
+  
+     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "package": "com.yourname.cafequest",
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyB_f8Qw6jwi42Z8ZVHT4tjgPer5KSRsv2I"
+        }
+      }
     },
+
+    
     "web": {
       "favicon": "./assets/favicon.png"
     }
